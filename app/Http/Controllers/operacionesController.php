@@ -112,7 +112,7 @@ class OperacionesController extends Controller
         }
         else
         {
-            return "No son amigos";
+            return "No son amigoss";
         }
     }
 }
